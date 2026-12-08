@@ -18,6 +18,7 @@ title: "Archive of my Journey"
 - [[Rotta Edo-Juku & Giappone Tradizionale ⛩️]]
 	  
 
+
 ## 🌸 Esplorazioni Giapponesi 🇯🇵
 -  [[Marzo 2025 💻]] 
     
@@ -25,6 +26,7 @@ title: "Archive of my Journey"
 	
 - [[Novembre 2026 🏮]]
 	
+
 
 ## ✨Suggerimenti 🇯🇵
 - [[Cibo 🍜]] - _Tipico e tradizionale_

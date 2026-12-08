@@ -49,6 +49,25 @@ In questa mappa segno i punti esatti dove ho mangiato bene, _quelli con l'icona 
 
 ## [Karaage](https://maps.app.goo.gl/oHCSMy9TCTaJCNrR6) vicino alla stazione di #Higashi-Nakano
 ![[Karaage.jpg|400]]
+![[Karaage vicino alla stazione di Higashi-Nakano.jpg|400]]
+
+
+## [Soba](https://maps.app.goo.gl/QsiDyK6mnvNsqZmQ9) vicino alla stazione di #Higashi-Nakano 
+![[Soba e Tempura vicino alla stazione di Higashi-Nakano.jpg|400]]
+![[Soba e Tempura vicino alla stazione di Higashi-Nakano_2.jpg|400]]
+
+
+## [Ramen](https://maps.app.goo.gl/65xyi3CDWdDhuXBK9) vicino alla stazione di #Higashi-Nakano 
+![[Ramen vicino alla stazione di Higashi-Nakano.jpg|400]]
+![[Ramen vicino alla stazione di Higashi-Nakano_2.jpg|400]]
+![[Ramen vicino alla stazione di Higashi-Nakano_3.jpg|400]]
+![[Ramen vicino alla stazione di Higashi-Nakano_4.jpg|400]]
+
+
+## [Curry](https://maps.app.goo.gl/EsMHTYS35qcXaqtEA) vicino alla stazione di #Higashi-Nakano 
+![[Curry vicino alla stazione di Higashi-Nakano.jpg|400]]
+![[Curry vicino alla stazione di Higashi-Nakano_2.jpg|400]]
+![[Curry vicino alla stazione di Higashi-Nakano_3.jpg|400]]
 
 
 ## [Tonkatsu](https://maps.app.goo.gl/qonNgtodgZbRSn9K7) vicino alla stazione di #Akihabara
@@ -105,5 +124,41 @@ In questa mappa segno i punti esatti dove ho mangiato bene, _quelli con l'icona 
 ![[Tonkatsu_3.jpg|400]]
 
 
+## [Tonkatsu](https://maps.app.goo.gl/mCpnkyrWbSoAv7sM8) vicino alla stazione di #Koiwa 
+![[Tonkatsu vicino alla stazione di Koiwa.jpg|400]]
+![[Tonkatsu vicino alla stazione di Koiwa_2.jpg|400]]
+
+
 ## [Taiyaki](https://maps.app.goo.gl/u5A2BZyCVUtFbHcB7) vicino alla stazione di #Matsumoto
 ![[Taiyaki.jpg|400]]
+
+
+## [Kaiten Sushi](https://maps.app.goo.gl/jgaedL5ARfb6mde57) vicino alla stazione #Shinjuku
+![[Kaiten Sushi vicino alla stazione di Shinjuku.jpg|400]]
+![[Kaiten Sushi vicino alla stazione di Shinjuku_2.jpg|400]]
+
+
+## [Omurice](https://maps.app.goo.gl/1knTk85zhWWCsfNx9) vicino alla stazione di #Shinjuku 
+![[Omurice e Tonkatsu vicino alla stazione di Shinjuku.jpg|400]]
+
+
+## [Ramen](https://maps.app.goo.gl/DvZheBPEBK8gS1ML6) vicino alla stazione di #Seibu-Yagisawa
+![[Ramen vicino alla stazione di Seibu-Yagisawa.jpg|400]]
+![[Ramen vicino alla stazione di Seibu-Yagisawa_2.jpg|400]]
+
+
+## [Miso ramen](https://maps.app.goo.gl/UPGfbbchoaD624x68) vicino alla stazione Ryōgoku
+![[Miso Ramen vicino alla stazione di Ryōgoku.jpg|400]]
+![[Miso Ramen vicino alla stazione di Ryōgoku_2.jpg|400]]
+
+
+## [Tare katsu](https://maps.app.goo.gl/X76o4MAnEbyEsoCU7) vicino alla stazione di #Jimbōchō
+![[Tare Katsu vicino alla stazione di Jimbōchō.jpg|400]]
+
+
+## [Tonkatsu curry](https://maps.app.goo.gl/NrzZQ9kD8hWABTnD7) vicino alla stazione #Nakano
+![[Tonkatsu Curry vicino alla stazione di Nakano.jpg|400]]
+
+
+## [Yakiniku Don](https://maps.app.goo.gl/kBNAxMgYk27tzDzh6) vicino alla stazione di #Owada
+![[Yakiniku Don vicino alla stazione di Owada.jpg|400]]
