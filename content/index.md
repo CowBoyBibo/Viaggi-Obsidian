@@ -4,7 +4,7 @@ title: "Archive of my Journey"
 
 ![[copertina.jpg|697]]
 
->[!quote] 
+>[!abstract] 
 ># Benvenuto nel mio archivio
 >
 >Questo non è un blog di viaggi, e non vuole esserlo...
