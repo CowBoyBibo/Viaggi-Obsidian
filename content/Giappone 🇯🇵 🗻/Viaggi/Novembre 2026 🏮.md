@@ -60,7 +60,7 @@
 ---
 - GIORNO 08/11
 	- Mattina a Jimbocho
-	- Pranzo da [Niigata Katsudon Tarekatsu - Jimbōchō Suzurandōri Store 新潟カツ丼タレカツ 神保町すずらん通り店]((https://maps.app.goo.gl/kNnt2UnkHRjK7igF8?g_st=ic)
+	- Pranzo da [Niigata Katsudon Tarekatsu - Jimbōchō Suzurandōri Store 新潟カツ丼タレカツ 神保町すずらん通り店](https://maps.app.goo.gl/kNnt2UnkHRjK7igF8?g_st=ic)
 	- Pomeriggio visita al [Palazzo imperiale di Tokyo](https://maps.app.goo.gl/38R3rmvcWSfTArGW8)
 	- Cena da  [餃子や獅丸 東中野店](https://maps.app.goo.gl/MdBZhCWrTs1h2jxX9?g_st=ic) 
 ---
