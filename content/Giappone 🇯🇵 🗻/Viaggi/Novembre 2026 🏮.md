@@ -44,7 +44,7 @@
 	- Mattina visita alla [Nakano Broadway]([https://maps.app.goo.gl/dMWvc5kBSmNpdw2M9?g_st=ic](https://maps.app.goo.gl/dMWvc5kBSmNpdw2M9?g_st=ic))
 	- Pranzo da [カレーショップC&C 中野サンモール店]([https://maps.app.goo.gl/JaVJSq1n8HW72sRi6?g_st=ic](https://maps.app.goo.gl/JaVJSq1n8HW72sRi6?g_st=ic))
 	- Pomeriggio visita al [BOOKOFF SUPER BAZAAR]([https://maps.app.goo.gl/GyaxXUtjxkYhWdR88?g_st=ic](https://maps.app.goo.gl/GyaxXUtjxkYhWdR88?g_st=ic))
-	- Cena da Cena da [餃子や獅丸 東中野店]([https://maps.app.goo.gl/MdBZhCWrTs1h2jxX9?g_st=ic](https://maps.app.goo.gl/MdBZhCWrTs1h2jxX9?g_st=ic))
+	- Cena da  [餃子や獅丸 東中野店]([https://maps.app.goo.gl/MdBZhCWrTs1h2jxX9?g_st=ic](https://maps.app.goo.gl/MdBZhCWrTs1h2jxX9?g_st=ic))
 ---
 - GIORNO 06/11
 	- Mattina visita al [Parco di Ueno](https://maps.app.goo.gl/7aT5nSdmJpncBPG66)
@@ -62,7 +62,7 @@
 	- Mattina a Jimbocho
 	- Pranzo da [Niigata Katsudon Tarekatsu - Jimbōchō Suzurandōri Store 新潟カツ丼タレカツ 神保町すずらん通り店]((https://maps.app.goo.gl/kNnt2UnkHRjK7igF8?g_st=ic)
 	- Pomeriggio visita al [Palazzo imperiale di Tokyo](https://maps.app.goo.gl/38R3rmvcWSfTArGW8)
-	- Cena da Cena da [餃子や獅丸 東中野店](https://maps.app.goo.gl/MdBZhCWrTs1h2jxX9?g_st=ic) 
+	- Cena da  [餃子や獅丸 東中野店](https://maps.app.goo.gl/MdBZhCWrTs1h2jxX9?g_st=ic) 
 ---
 - GIORNO 09/11
 	- Mattina visita al [BOOKOFF SUPER BAZAAR 西友大森店](https://maps.app.goo.gl/Vco2rJrwyVzzwi8m9?g_st=iw)
@@ -122,7 +122,7 @@
 	- Mattina visita al [Shibamata Taishakuten 柴又帝釈天](https://maps.app.goo.gl/yAc8DFXPEvK8sbeJ8?g_st=ic)
 	- Pranzo da [Tonkatsu Wako Shapo Koiwa 和幸 シャポー小岩店](https://maps.app.goo.gl/TBrfgiFzUyDTANL3A?g_st=ic)
 	- Mattina visita al [Parco di Ueno](https://maps.app.goo.gl/7aT5nSdmJpncBPG66)
-	- Cena da Cena da [餃子や獅丸 東中野店](https://maps.app.goo.gl/MdBZhCWrTs1h2jxX9?g_st=ic)
+	- Cena da  [餃子や獅丸 東中野店](https://maps.app.goo.gl/MdBZhCWrTs1h2jxX9?g_st=ic)
 ---
 - GIORNO 19/11
 	- Mattina visita a [Hard Off Mitaka Jindaiji Store ハードオフ三鷹深大寺店](https://maps.app.goo.gl/rg2ewwjbfYwUt6Y88?g_st=ic)

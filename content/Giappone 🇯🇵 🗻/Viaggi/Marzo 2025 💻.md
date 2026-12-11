@@ -22,7 +22,7 @@
 
 # ASSICURAZIONE
 122,89€ 3 Persone  [Columbus Assicurazioni](https://www.columbusassicurazioni.it/)
-13 GIORNI (01/03/2026 - 13/03/2026) 
+13 GIORNI (01/03/2025 - 13/03/2025) 
 
 # REVOLUT
 |          Euro |     |          Yen |

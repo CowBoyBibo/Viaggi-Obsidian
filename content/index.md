@@ -4,9 +4,21 @@ title: "Archive of my Journey"
 
 ![[copertina.jpg|697]]
 
-> [!quote] Questo è il mio archivio dei viaggi sulla mia _personalissima esperienza_...                  Spero possa tornarti utile
-> 
-
+>[!quote] 
+># Benvenuto nel mio archivio
+>
+>Questo non è un blog di viaggi, e non vuole esserlo...
+>
+>È nato come nascono gli appunti a lezione: stavo scrivendo il resoconto spese di un viaggio sul Blocco Note, e mi sono detto che sarebbe stato utile tenerlo da parte. Per me, per ricordarmi quanto avevo speso e dove ero stato. E per te, se un giorno mi chiedi "quanto costa andare in Giappone?" o "dove si mangia bene lì?".
+>
+>Qui trovi solo cose che ho provato davvero: itinerari, costi veri, posti dove ho mangiato, errori da evitare.
+>
+>Niente social, niente like, solo appunti.
+>
+>Se è la prima volta che vai in Giappone, parti dal [[Il Giro Classico (Golden Route) 🎌|Giro Classico]].
+>Se ci sei già stato, vai diretto ai [[Cibo 🍜|posti dove ho mangiato bene]] e alle [[Gite 🗾|gite fuori porta]].
+>
+>### Buon viaggio.
 
  
  ![[Mappa 🗺️]]
