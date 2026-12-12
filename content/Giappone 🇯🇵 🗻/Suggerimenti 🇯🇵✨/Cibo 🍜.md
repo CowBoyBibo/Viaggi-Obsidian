@@ -8,6 +8,9 @@ In Giappone, se vuoi mangiare davvero bene, devi smettere di guardare l'estetica
 
 In questa sezione raccolgo i posti che mi hanno convinto, sparsi un po' ovunque, seguendo un unico grande pattern che non sbaglia mai.
 
+Se trovi la foto qui sotto, vuol dire che mi è piaciuto. Punto.  
+Per il resto (cosa ordinare, quanto costa e perché ci tornerei) clicca sul nome del posto e leggi la mia recensione su Google Maps, è lì che la scrivo.
+
 ---
 
 > [!danger] La Regola d'Oro: Più è marcio, più è buono
@@ -38,11 +41,6 @@ In questa mappa segno i punti esatti dove ho mangiato bene, _quelli con l'icona 
 
 > [!tip] Un consiglio per te
 > Non farti paranoie per la lingua. In questi posti "marci" spesso non sanno una parola di inglese, ma basta un "Kore, kudasai" (questo, per favore) indicando il piatto di qualcuno o una foto. Fine. La pancia ringrazierà.
-
-## [Omurice](https://maps.app.goo.gl/pQ8aGSVYvrcyWPhJ7) vicino alla stazione di #Takadanobaba
-![[Omurice.jpeg|400]]
-
-
 ## [Ravioli](https://maps.app.goo.gl/YGekXw4RGC5omnWV6) vicino alla stazione di #Higashi-Nakano
 ![[Ravioli.jpg|400]]
 
@@ -68,6 +66,10 @@ In questa mappa segno i punti esatti dove ho mangiato bene, _quelli con l'icona 
 ![[Curry vicino alla stazione di Higashi-Nakano.jpg|400]]
 ![[Curry vicino alla stazione di Higashi-Nakano_2.jpg|400]]
 ![[Curry vicino alla stazione di Higashi-Nakano_3.jpg|400]]
+
+
+## [Omurice](https://maps.app.goo.gl/pQ8aGSVYvrcyWPhJ7) vicino alla stazione di #Takadanobaba
+![[Omurice.jpeg|400]]
 
 
 ## [Tonkatsu](https://maps.app.goo.gl/qonNgtodgZbRSn9K7) vicino alla stazione di #Akihabara
@@ -147,7 +149,7 @@ In questa mappa segno i punti esatti dove ho mangiato bene, _quelli con l'icona 
 ![[Ramen vicino alla stazione di Seibu-Yagisawa_2.jpg|400]]
 
 
-## [Miso ramen](https://maps.app.goo.gl/UPGfbbchoaD624x68) vicino alla stazione Ryōgoku
+## [Miso ramen](https://maps.app.goo.gl/UPGfbbchoaD624x68) vicino alla stazione #Ryōgoku
 ![[Miso Ramen vicino alla stazione di Ryōgoku.jpg|400]]
 ![[Miso Ramen vicino alla stazione di Ryōgoku_2.jpg|400]]
 
